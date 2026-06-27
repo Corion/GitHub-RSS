@@ -58,6 +58,7 @@ my %module = (
         'Net::GitHub'               => 0,
         'DBIx::RunSQL'              => 0,
         'DBD::SQLite'               => 0,
+        'SQL::Translator'           => 0,
         'JSON'                      => 0,
         'XML::RSS'                  => 0,
         'XML::Feed'                 => 0,
