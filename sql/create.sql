@@ -48,6 +48,7 @@ create table "comment" (
    ,"created_at" datetime not null
    ,"html_url" varchar(1024)
    ,"issue_url" varchar(1024)
+   ,"minimized" varchar(10) -- boolean ...
    ,"node_id" varchar(255)
    ,"updated_at" datetime
    ,"url" varchar(1024)
