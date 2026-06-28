@@ -44,6 +44,7 @@
             "Moo" : "2",
             "Net::GitHub" : "0",
             "PerlX::Maybe" : "0",
+            "SQL::Translator" : "0",
             "Text::Markdown" : "0",
             "XML::Feed" : "0",
             "XML::RSS" : "0",
@@ -68,7 +69,7 @@
          "web" : "https://github.com/Corion/GitHub-RSS"
       }
    },
-   "version" : "0.05",
+   "version" : "0.06",
    "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 1
 }
